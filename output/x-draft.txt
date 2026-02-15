@@ -1,0 +1,14 @@
+【パターン1】
+AIエージェントに「アプリ企画して、作って、デプロイして」と頼んだら、本当に全部やってくれた。人間がやったのは「1番を選ぶ」だけ。
+#AIエージェント #ClaudeCode #個人開発
+https://pomodoro-flow-green.vercel.app
+
+【パターン2】
+Claude Codeに「10個アプリ案出して→選んだやつ実装して→デプロイして」と指示したら、ポモドーロタイマーが爆誕した。企画からデプロイまで全自動の時代。
+#AI開発 #ポモドーロ #ClaudeCode
+https://pomodoro-flow-green.vercel.app
+
+【パターン3】
+AIが企画→実装→デプロイまで自律的にこなす実験をしてみた。できあがったのはポモドーロタイマー。外部API不要、ブラウザだけで動くシンプルなやつ。
+#AIエージェント #WebApp #自動化
+https://pomodoro-flow-green.vercel.app
